@@ -1,0 +1,27 @@
+# 1 Python stuff
+__pycache__/
+*.pyc
+venv/
+.venv/
+.env/
+
+# 2 IDE and system
+.idea/
+.DS_Store/
+
+
+# 3 ignoring dataset
+Multiview_Leap2_Hand_Pose_Dataset/
+
+# 4 ignoring landmarks
+_preprocessed_landmarks/
+
+# 5 model weights
+*.pth
+*.pt
+
+# 6 results
+confusions/
+landmarks_confusions/
+results.csv
+updated_results_only_landmarks.csv
