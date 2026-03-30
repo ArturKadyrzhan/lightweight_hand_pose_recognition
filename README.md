@@ -11,7 +11,7 @@ The authors are Artur Kadyrzhanov, Sergio Esteban-Romero, Manuel Gil-Martín, Ma
 Italy and Universidad Politécnica de Madrid,Spain. 
 
 ## Setup
-- Install Anaconda or Miniconda
+- Install Anaconda or Python 3.12
 - Install the dependencies of the project using `pip install -r requirements.txt`
 - Clone the repository: https://github.com/ArturKadyrzhan/lightweight_hand_pose_recognition.git
 - To request access for the dataset, please contact: **kadyrzhanov.2000283@studenti.uniroma1.it**
