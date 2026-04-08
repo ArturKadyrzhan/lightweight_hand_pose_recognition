@@ -2,18 +2,17 @@
 
 <p align="center">
 
-| [DOI](https://doi.org/https://www.scitepress.org/Link.aspx?doi=10.5220/0014235600004052) | [Scitepress](https://www.scitepress.org/https://www.scitepress.org/PublishedPapers/2026/142356/) |
+| [DOI](https://www.scitepress.org/Link.aspx?doi=10.5220/0014235600004052) | [Scitepress](https://www.scitepress.org/PublishedPapers/2026/142356/) |
 | ----------------------- | ----------------------------------------- |
 
 </p>
 Welcome to the repository of the ICAART 2026 paper.
 The authors are Artur Kadyrzhanov, Sergio Esteban-Romero, Manuel Gil-Martín, Marco Raoul Marini from Sapienza University of Rome, 
-Italy and Universidad Politécnica de Madrid,Spain. 
+Italy and Universidad Politécnica de Madrid, Spain. 
 
 ## Setup
 - Install Anaconda or Python 3.12
 - Install the dependencies of the project using `pip install -r requirements.txt`
-- Clone the repository: https://github.com/ArturKadyrzhan/lightweight_hand_pose_recognition.git
 - To request access for the dataset, please contact: **kadyrzhanov.2000283@studenti.uniroma1.it**
 - After obtaining the dataset, run preprocessing script: **leap2code.py**
 
